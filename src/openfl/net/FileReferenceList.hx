@@ -1,6 +1,7 @@
 package openfl.net;
 
 #if !flash
+#if (desktop || mobile)
 import haxe.io.Path;
 import openfl.events.Event;
 import openfl.events.EventDispatcher;
